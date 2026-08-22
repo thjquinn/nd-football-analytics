@@ -1,0 +1,8 @@
+pandas 
+polars 
+scikit-learn 
+xgboost 
+streamlit 
+plotly 
+shap 
+duckdb 
